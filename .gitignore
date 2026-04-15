@@ -367,6 +367,6 @@ FodyWeavers.xsd
 appsettings.json
 **/appsettings.json
 
-
+"TestApp/Backend/TestGitignore/TestGitignoreApi/appsettings.Development.json"
 appsettings.Development.json
 **/appsettings.Development.json
